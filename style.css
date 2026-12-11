@@ -203,3 +203,6 @@ html.ui-mini body:not(.home) .ui-bar { opacity: 0; pointer-events: none; visibil
 /* ---------- 2026-12-11 : sombre, calme, élégant ---------- */
 :root{--bg:#10121a;--panel:#151823;--panel-2:#1b1f2c;--line:#232839;--line-2:#303649;--text:#dfe1ea;--muted:#999db0;--amber:#c3a6c9;--amber-ink:#17121c;--f-ui:'Figtree',system-ui,sans-serif}
 button{border-radius:10px}
+
+/* ---------- 2026-12-11 : affichage en jeu allégé ---------- */
+#side,#speedbox,#topbar{background:rgba(10,12,16,.55)!important;border-color:transparent!important;box-shadow:none!important;border-radius:12px}
