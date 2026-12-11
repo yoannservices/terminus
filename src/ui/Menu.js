@@ -166,7 +166,7 @@ export class Menu {
       : this.tab === 'carriere' ? this.carrierePage() : this.reglagesPage();
     this.root.innerHTML = `<div class="term">
       <aside class="side">
-        <div class="sign"><h1>Terminus</h1></div>
+        <div class="sign"><h1><small class="genre" style="display:block;font-size:max(14px,.32em);letter-spacing:.04em;line-height:1.6">Bus</small>Terminus</h1></div>
         <p class="sub">Régulation du réseau</p>
         <nav class="nav" aria-label="Pages">${PAGES.map(([k, n]) => `<button class="${this.tab === k ? 'on' : ''}" aria-current="${this.tab === k ? 'page' : 'false'}" data-act="tab:${k}">${n}</button>`).join('')}</nav>
         <div class="side-foot">

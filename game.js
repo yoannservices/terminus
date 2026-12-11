@@ -4281,7 +4281,7 @@ ${t()?`<div class="r"><span>Guidage de conduite</span><span>${s("guide",n()?[["s
         ${["1","sol"].includes(document.documentElement.dataset.guide)?`<div class="row"><span>Guidage</span><div class="seg">${da("guide",[["haut","Fl\xE8che"],["sol","Trac\xE9 au sol"],["both","Les deux"],["none","Rien"]],Ke.guide)}</div></div>`:""}
       </div>`}render(){let e=this.g,t=e.economy,n=t.d,i=this.tab==="service"?this.servicePage():this.tab==="garage"?this.garagePage():this.tab==="carriere"?this.carrierePage():this.reglagesPage();this.root.innerHTML=`<div class="term">
       <aside class="side">
-        <div class="sign"><h1>Terminus</h1></div>
+        <div class="sign"><h1><small class="genre" style="display:block;font-size:max(14px,.32em);letter-spacing:.04em;line-height:1.6">Bus</small>Terminus</h1></div>
         <p class="sub">R\xE9gulation du r\xE9seau</p>
         <nav class="nav" aria-label="Pages">${Uw.map(([s,o])=>`<button class="${this.tab===s?"on":""}" aria-current="${this.tab===s?"page":"false"}" data-act="tab:${s}">${o}</button>`).join("")}</nav>
         <div class="side-foot">

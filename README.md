@@ -1,4 +1,4 @@
-# Terminus
+# Bus – Terminus
 
 Ancien nom : Bus City Simulator. Dossier et clés de sauvegarde inchangés.
 
@@ -24,7 +24,7 @@ Les modules ES exigent un serveur HTTP (le double-clic sur `index.html` ne march
 npx --yes http-server . -p 5180 -c-1 -o
 ```
 
-puis http://localhost:5180/loisirs/terminus/
+puis http://localhost:5180/loisirs/bus-terminus/
 
 ## Touches
 
@@ -63,3 +63,7 @@ Résumé de ce que fait le code, tenu à jour à chaque modification : le lire s
 ## Crédits des modèles 3D
 
 Véhicules réels sous licence CC-BY (Sketchfab) : auteurs et licences dans `assets/models/CREDITS.md`.
+
+
+## Interface (2026-12-11)
+Thème sombre et calme (bloc daté à la fin de `style.css`).
