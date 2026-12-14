@@ -48,6 +48,7 @@ export class Menu {
     if (!this.open) this.played = true;
     document.body.classList.toggle('home', this.open); // menu ouvert : HUD masqué, barre du site visible
     this.root.style.display = this.open ? 'block' : 'none';
+    this.root.dataset.pause = this.open && this.played; // lu par assets/site.js : menu Projets en pause seulement
     if (this.open) this.render();
   }
   act(a) {
